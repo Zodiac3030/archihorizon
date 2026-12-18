@@ -65,7 +65,7 @@ def main():
 {json.dumps(raw_articles, ensure_ascii=False)}
 """
     res_articles = client.models.generate_content(
-        model=model="gemini-3.5-flash-lite",,
+        model="gemini-3.5-flash-lite",
         contents=prompt_articles,
         config=types.GenerateContentConfig(response_mime_type="application/json")
     )
@@ -90,7 +90,7 @@ def main():
 {json.dumps(processed_articles[:20], ensure_ascii=False)}
 """
     res_report = client.models.generate_content(
-        model=model="gemini-3.5-flash-lite",,
+        model="gemini-3.5-flash-lite",
         contents=prompt_report,
         config=types.GenerateContentConfig(response_mime_type="application/json")
     )
