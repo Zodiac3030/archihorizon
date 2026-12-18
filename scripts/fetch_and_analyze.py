@@ -1,206 +1,116 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ArchiHorizon — 자동 업데이트 건축 트렌드 & 미래 분석</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
-  <style>
-    body { font-family: 'Pretendard', sans-serif; background-color: #f8fafc; color: #0f172a; }
-  </style>
-</head>
-<body class="min-h-screen">
-  <header class="bg-slate-900 text-white sticky top-0 z-20 shadow">
-    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap justify-between items-center gap-2">
-      <div>
-        <h1 class="text-xl font-bold tracking-tight">ARCHIHORIZON</h1>
-        <p class="text-xs text-slate-400">국내외 건축 기사 자동 스크랩 · 키워드 분석 · AI 미래 예측</p>
-      </div>
-      <div class="text-xs bg-slate-800 px-3 py-1.5 rounded-full text-emerald-400 font-medium" id="updatedAt">
-        데이터 불러오는 중...
-      </div>
-    </div>
-  </header>
+import os
+import json
+import feedparser
+from datetime import datetime, timezone, timedelta
+from google import genai
+from google.genai import types
 
-  <main class="max-w-6xl mx-auto px-4 py-8 space-y-8">
-    <!-- AI 미래 방향성 리포트 -->
-    <section id="reportSection" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 hidden">
-      <div class="flex items-center gap-2 mb-3">
-        <span class="px-2.5 py-1 text-xs font-semibold bg-indigo-100 text-indigo-700 rounded-md">AI FUTURE FORECAST</span>
-        <span class="text-xs text-slate-500">최근 스크랩 기사 기반 자동 생성</span>
-      </div>
-      <h2 id="reportHeadline" class="text-2xl font-bold text-slate-900 mb-4"></h2>
+# 1. 수집할 국내외 건축 RSS 피드 목록
+FEEDS = [
+    {"name": "ArchDaily", "region": "해외", "url": "https://www.archdaily.com/rss"},
+    {"name": "Dezeen", "region": "해외", "url": "https://www.dezeen.com/architecture/feed/"},
+    {"name": "구글뉴스(국내건축)", "region": "국내", "url": "https://news.google.com/rss/search?q=%EA%B1%B4%EC%B6%95+%EC%84%A4%EA%B3%84+%ED%8A%B8%EB%A0%8C%EB%93%9C&hl=ko&gl=KR&ceid=KR:ko"},
+]
 
-      <div class="grid md:grid-cols-3 gap-4 mb-6">
-        <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
-          <div class="text-xs font-bold text-indigo-600 mb-1">단기 (1~2년)</div>
-          <p id="outlookShort" class="text-sm text-slate-700 leading-relaxed"></p>
-        </div>
-        <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
-          <div class="text-xs font-bold text-indigo-600 mb-1">중기 (3~5년)</div>
-          <p id="outlookMid" class="text-sm text-slate-700 leading-relaxed"></p>
-        </div>
-        <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
-          <div class="text-xs font-bold text-indigo-600 mb-1">장기 (10년 후)</div>
-          <p id="outlookLong" class="text-sm text-slate-700 leading-relaxed"></p>
-        </div>
-      </div>
+def fetch_articles(limit_per_feed=8):
+    articles = []
+    for feed_info in FEEDS:
+        try:
+            parsed = feedparser.parse(feed_info["url"])
+            for entry in parsed.entries[:limit_per_feed]:
+                articles.append({
+                    "title": entry.get("title", "").strip(),
+                    "link": entry.get("link", "").strip(),
+                    "published": entry.get("published", ""),
+                    "source": feed_info["name"],
+                    "region": feed_info["region"],
+                    "raw_summary": entry.get("summary", "")[:300]
+                })
+        except Exception as e:
+            print(f"[{feed_info['name']}] 수집 오류: {e}")
+    return articles
 
-      <div class="grid md:grid-cols-2 gap-6 text-sm">
-        <div>
-          <h3 class="font-bold text-slate-800 mb-2">🔍 포착된 작은 변화 신호 (Weak Signals)</h3>
-          <ul id="weakSignals" class="list-disc pl-5 space-y-1 text-slate-600"></ul>
-        </div>
-        <div class="space-y-3">
-          <div>
-            <h3 class="font-bold text-slate-800 mb-1">🌏 해외 vs 국내 흐름 비교</h3>
-            <p id="globalVsKorea" class="text-slate-600 leading-relaxed"></p>
-          </div>
-          <div class="bg-amber-50 border border-amber-200 p-3 rounded-xl">
-            <h3 class="font-bold text-amber-900 text-xs mb-1">💡 건축 인사이트</h3>
-            <p id="actionTip" class="text-amber-800 text-xs leading-relaxed"></p>
-          </div>
-        </div>
-      </div>
-    </section>
+def main():
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        raise ValueError("GEMINI_API_KEY 환경 변수가 설정되지 않았습니다.")
 
-    <!-- 키워드 차트 & 필터 -->
-    <section class="grid md:grid-cols-3 gap-6">
-      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 md:col-span-2">
-        <h3 class="font-bold text-slate-800 mb-3">📊 상위 건축 키워드 트렌드</h3>
-        <div class="h-56"><canvas id="keywordChart"></canvas></div>
-      </div>
-      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 flex flex-col justify-between">
-        <div>
-          <h3 class="font-bold text-slate-800 mb-3">🏷️ 키워드별 모아보기</h3>
-          <div id="keywordButtons" class="flex flex-wrap gap-2"></div>
-        </div>
-        <div class="mt-4 pt-4 border-t border-slate-100 flex gap-2">
-          <button onclick="setRegion('ALL')" class="region-btn flex-1 py-1.5 text-xs font-semibold rounded-lg bg-slate-900 text-white">전체</button>
-          <button onclick="setRegion('국내')" class="region-btn flex-1 py-1.5 text-xs font-semibold rounded-lg bg-slate-100 text-slate-700">국내</button>
-          <button onclick="setRegion('해외')" class="region-btn flex-1 py-1.5 text-xs font-semibold rounded-lg bg-slate-100 text-slate-700">해외</button>
-        </div>
-      </div>
-    </section>
+    client = genai.Client(api_key=api_key)
+    raw_articles = fetch_articles()
 
-    <!-- 기사 피드 -->
-    <section>
-      <div class="flex justify-between items-center mb-4">
-        <h3 class="text-lg font-bold text-slate-900">📰 스크랩된 국내외 건축 기사 (<span id="articleCount">0</span>)</h3>
-      </div>
-      <div id="articleGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-    </section>
-  </main>
+    if not raw_articles:
+        raise RuntimeError("수집된 기사가 없습니다.")
 
-  <script>
-    let allArticles = [];
-    let selectedKeyword = 'ALL';
-    let selectedRegion = 'ALL';
+    # 2. 기사 번역, 요약 및 키워드 추출
+    prompt_articles = f"""
+다음은 국내외 건축 기사 목록입니다. 각 기사를 분석해 아래 JSON 배열 형식으로 반환하세요.
+- 해외 기사는 제목을 자연스러운 한국어로 번역하세요.
+- summary는 건축적 핵심 내용을 2문장 이내의 한국어로 요약하세요.
+- keywords는 건축 트렌드 핵심 키워드 2~3개(한국어, '#' 제외)를 뽑으세요.
 
-    async function init() {
-      try {
-        const res = await fetch('./data/news_data.json?t=' + Date.now());
-        if (!res.ok) throw new Error('아직 데이터 파일이 생성되지 않았습니다.');
-        const data = await res.json();
+형식:
+[
+  {{
+    "title_ko": "한국어 제목",
+    "summary": "2문장 요약",
+    "keywords": ["키워드1", "키워드2"],
+    "source": "원본 source 유지",
+    "region": "원본 region 유지",
+    "published": "원본 published 유지",
+    "link": "원본 link 유지"
+  }}
+]
 
-        document.getElementById('updatedAt').textContent = `마지막 자동 업데이트: ${data.updated_at || '대기 중'}`;
-        allArticles = data.articles || [];
+기사 목록:
+{json.dumps(raw_articles, ensure_ascii=False)}
+"""
+    res_articles = client.models.generate_content(
+        model="gemini-2.5-flash",
+        contents=prompt_articles,
+        config=types.GenerateContentConfig(response_mime_type="application/json")
+    )
+    processed_articles = json.loads(res_articles.text)
 
-        if (data.future_report) renderReport(data.future_report);
-        renderKeywordsAndChart();
-        renderArticles();
-      } catch (err) {
-        document.getElementById('updatedAt').textContent = '초기 데이터 대기 중';
-        document.getElementById('articleGrid').innerHTML =
-          `<div class="col-span-full bg-white p-8 rounded-2xl text-center text-slate-500 border border-dashed border-slate-300">
-            GitHub Actions를 한 번 실행하면 <code>data/news_data.json</code>이 자동 생성되며 기사가 표시됩니다.
-          </div>`;
-      }
+    # 3. 미래 방향성 리포트 생성
+    prompt_report = f"""
+아래 최근 국내외 건축 기사 요약들을 종합해, 건축 미래 트렌드 리포트를 아래 JSON 형식으로 작성하세요.
+
+형식:
+{{
+  "headline": "오늘의 건축 트렌드를 관통하는 한 줄 헤드라인",
+  "outlook_short": "단기(1~2년) 전망 2문장",
+  "outlook_mid": "중기(3~5년) 전망 2문장",
+  "outlook_long": "장기(10년 후) 전망 2문장",
+  "weak_signals": ["포착된 작은 변화 신호 1", "변화 신호 2", "변화 신호 3"],
+  "global_vs_korea": "해외와 국내 건축 흐름 비교 2문장",
+  "action_tip": "건축 설계자/학생을 위한 실전 인사이트 1~2문장"
+}}
+
+기사 데이터:
+{json.dumps(processed_articles[:20], ensure_ascii=False)}
+"""
+    res_report = client.models.generate_content(
+        model="gemini-2.5-flash",
+        contents=prompt_report,
+        config=types.GenerateContentConfig(response_mime_type="application/json")
+    )
+    future_report = json.loads(res_report.text)
+
+    # 4. data/news_data.json 저장
+    kst = timezone(timedelta(hours=9))
+    updated_at = datetime.now(kst).strftime("%Y-%m-%d %H:%M KST")
+
+    output = {
+        "updated_at": updated_at,
+        "future_report": future_report,
+        "articles": processed_articles
     }
 
-    function renderReport(r) {
-      document.getElementById('reportSection').classList.remove('hidden');
-      document.getElementById('reportHeadline').textContent = r.headline;
-      document.getElementById('outlookShort').textContent = r.outlook_short;
-      document.getElementById('outlookMid').textContent = r.outlook_mid;
-      document.getElementById('outlookLong').textContent = r.outlook_long;
-      document.getElementById('globalVsKorea').textContent = r.global_vs_korea;
-      document.getElementById('actionTip').textContent = r.action_tip;
-      document.getElementById('weakSignals').innerHTML = (r.weak_signals || []).map(s => `<li>${s}</li>`).join('');
-    }
+    os.makedirs("data", exist_ok=True)
+    with open("data/news_data.json", "w", encoding="utf-8") as f:
+        json.dump(output, f, ensure_ascii=False, indent=2)
 
-    function renderKeywordsAndChart() {
-      const counts = {};
-      allArticles.forEach(a => (a.keywords || []).forEach(k => counts[k] = (counts[k] || 0) + 1));
-      const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+    print(f"성공: 총 {len(processed_articles)}건의 기사와 미래 리포트를 저장했습니다.")
 
-      const btnContainer = document.getElementById('keywordButtons');
-      btnContainer.innerHTML = `<button onclick="setKeyword('ALL')" class="px-2.5 py-1 text-xs rounded-full font-medium ${selectedKeyword === 'ALL' ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700'}">전체</button>` +
-        sorted.slice(0, 12).map(([k, c]) =>
-          `<button onclick="setKeyword('${k}')" class="px-2.5 py-1 text-xs rounded-full font-medium ${selectedKeyword === k ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}">#${k} (${c})</button>`
-        ).join('');
-
-      const top8 = sorted.slice(0, 8);
-      new Chart(document.getElementById('keywordChart'), {
-        type: 'bar',
-        data: {
-          labels: top8.map(x => '#' + x[0]),
-          datasets: [{ label: '기사 수', data: top8.map(x => x[1]), backgroundColor: '#4f46e5', borderRadius: 6 }]
-        },
-        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, ticks: { stepSize: 1 } } } }
-      });
-    }
-
-    function setKeyword(k) {
-      selectedKeyword = k;
-      renderArticles();
-      // 버튼 스타일 갱신
-      document.querySelectorAll('#keywordButtons button').forEach(btn => {
-        const isTarget = (k === 'ALL' && btn.textContent === '전체') || btn.textContent.startsWith('#' + k + ' ');
-        btn.className = `px-2.5 py-1 text-xs rounded-full font-medium ${isTarget ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`;
-      });
-    }
-
-    function setRegion(r) {
-      selectedRegion = r;
-      renderArticles();
-      document.querySelectorAll('.region-btn').forEach(btn => {
-        const isTarget = (r === 'ALL' && btn.textContent === '전체') || btn.textContent === r;
-        btn.className = `region-btn flex-1 py-1.5 text-xs font-semibold rounded-lg ${isTarget ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-700'}`;
-      });
-    }
-
-    function renderArticles() {
-      const filtered = allArticles.filter(a => {
-        const matchK = selectedKeyword === 'ALL' || (a.keywords || []).includes(selectedKeyword);
-        const matchR = selectedRegion === 'ALL' || a.region === selectedRegion;
-        return matchK && matchR;
-      });
-
-      document.getElementById('articleCount').textContent = filtered.length;
-      document.getElementById('articleGrid').innerHTML = filtered.map(a => `
-        <article class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 flex flex-col justify-between hover:shadow-md transition">
-          <div>
-            <div class="flex justify-between items-center text-xs mb-2">
-              <span class="px-2 py-0.5 rounded font-semibold ${a.region === '국내' ? 'bg-emerald-50 text-emerald-700' : 'bg-sky-50 text-sky-700'}">${a.region} · ${a.source}</span>
-              <span class="text-slate-400">${(a.published || '').slice(0, 16)}</span>
-            </div>
-            <h4 class="font-bold text-slate-900 mb-2 leading-snug">${a.title_ko}</h4>
-            <p class="text-sm text-slate-600 leading-relaxed mb-4">${a.summary}</p>
-          </div>
-          <div>
-            <div class="flex flex-wrap gap-1.5 mb-3">
-              ${(a.keywords || []).map(k => `<span class="text-xs px-2 py-0.5 bg-slate-100 text-slate-600 rounded-md">#${k}</span>`).join('')}
-            </div>
-            <a href="${a.link}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-indigo-600 hover:underline">원문 기사 읽기 →</a>
-          </div>
-        </article>
-      `).join('');
-    }
-
-    init();
-  </script>
-</body>
-</html>
+if __name__ == "__main__":
+    main()
