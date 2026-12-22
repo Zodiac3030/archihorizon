@@ -1,133 +1,169 @@
 {
-  "updated_at": "2026-12-22 08:28 KST",
+  "updated_at": "2026-12-23 08:28 KST",
   "future_report": {
-    "headline": "자연과의 공존 및 자원 재사용을 지향하는 생태적 건축과 AI 기반 스마트 설계의 융합",
-    "outlook_short": "건설 현장과 설계 분야 전반에 AI 도입이 가속화되며, 복잡한 설계도 분석과 에너지 효율 극대화가 표준으로 자리 잡을 것이다. 또한 친환경 목조 건축 및 자원 재사용을 강조하는 실용적 디자인 접근이 주류를 이룰 것이다.",
-    "outlook_mid": "도심 재생 프로젝트와 대규모 공공·문화 시설에서 주변 지형 및 생태적 가치를 보존하는 설계 방식이 보편화될 것이다. 국내외 주요 건설사와 세계적 건축가 그룹 간의 협업을 통해 하이엔드 주거 디자인의 혁신이 가속화될 전망이다.",
-    "outlook_long": "기후변화와 도시화 압력에 대응하기 위해 모든 건축물은 완전한 자원 순환 시스템과 자율적인 에너지 관리 능력을 갖추게 될 것이다. 자연과 단절된 형태가 아닌, 지형과 생태계를 적극적으로 수용하고 확장하는 유기농적 도시 인프라로 진화할 것이다.",
+    "headline": "자연과의 공존 및 산업 유산 재생을 중심으로 한 친환경 건축과 AI 디지털 전환의 가속화",
+    "outlook_short": "단기적으로는 AI 기반의 설계 자동화와 건설 현장 도입이 빠르게 확산되며, 버려진 산업 유산을 리노베이션하는 도시 재생 프로젝트가 주목받을 것입니다. 또한 기후 변화에 대응하는 플랫폼 구조 및 자연 친화적 주거 디자인이 실무의 핵심으로 자리 잡을 것입니다.",
+    "outlook_mid": "중기적으로는 건축과 가구, 재료의 경계를 허문 융합형 인테리어와 지역 맞춤형 공예적 파사드 기술이 대중화될 것입니다. 나아가 의료 시설을 넘어 일상 속 신체적·정신적 웰빙을 통합적으로 제공하는 헬스케어 중심의 공공 및 주거 건축이 표준이 될 것입니다.",
+    "outlook_long": "장기적으로는 자연을 단순한 배경이 아닌 건축의 주체로 삼는 생태적 건축이 완전히 정착하여 도시 인프라와 자연 환경의 경계가 사라질 것입니다. 첨단 AI와 지속 가능한 친환경 공법의 결합을 통해 인간과 환경이 상호작용하는 자생적 스마트 도시와 건축 생태계가 구축될 것입니다.",
     "weak_signals": [
-      "전통적 형태미보다 자원의 재사용과 일상의 실용적 필요를 우선시하는 건축상 평가 기준의 변화",
-      "금속 파사드나 적층형 볼륨 등 외부와 차분히 소통하거나 효율을 극대화하는 미니멀 파사드 디자인의 증가",
-      "AI 기반 디자인 프로세스를 통한 지속가능한 에너지 효율 극대화 및 건설 현장 자동화"
+      "범람원이나 협소 부지 등 극한 환경을 극복하는 플랫폼 및 적층형 구조의 증가",
+      "공장 내부 파빌리온 및 가구 제작자와의 협업을 통한 오피스 내 크리에이티브 공간 조성",
+      "점토 벽돌과 금속 패널 등 물성과 공예적 가치를 강조한 파사드 디자인의 재조명"
     ],
-    "global_vs_korea": "해외는 지형 분석, 생태적 가치 보존, 목조 및 금속 외장재를 활용한 자연 친화적 주거·공공 건축이 두드러지는 반면, 국내는 AI 기반 스마트 설계와 대형 건설사 중심의 글로벌 하이엔드 디자인 협업에 집중하는 양상을 보인다.",
-    "action_tip": "설계자는 전통적인 공간 구성을 넘어 자연과의 연속성과 자원 재사용을 고려한 시스템을 설계에 녹여내야 하며, AI 기술을 도구로 활용해 친환경성과 업무 효율성을 동시에 높이는 역량을 길러야 한다."
+    "global_vs_korea": "해외 건축 시장은 자연과의 공존, 공간 리노베이션, 지역성 기반의 친환경 주거 및 공공 건축 등 물리적·생태적 가치에 집중하고 있습니다. 반면 국내는 AI 기술의 설계 도면 분석 및 건설 현장 도입 등 디지털 전환과 효율성 중심의 트렌드가 강하게 나타나고 있습니다.",
+    "action_tip": "유행을 맹목적으로 좇기보다는 재료의 물성과 본질에 대한 직관을 믿고, AI 기반의 효율적 설계 도구와 지속 가능한 친환경 공법을 동시에 체화하는 역량을 기르세요."
   },
   "articles": [
     {
-      "title_ko": "바로네자 주택 / 스튜디오 아르투르 카사스",
-      "summary": "상파울루 교외의 경사지에 지어진 이 주택은 주변의 숲과 지형을 신중하게 분석하여 설계되었습니다. 가족 간의 화합을 중요시하는 거주자를 위해 전통적인 주거 공간의 개념을 새롭게 재정의했습니다.",
+      "title_ko": "카사 다 로샤 / HPA 아키테투라 에 인베스티멘투스",
+      "summary": "자연을 단순한 배경이 아닌 주체로 삼아 풍경에 대한 깊은 존중을 담아낸 건축 프로젝트입니다. 우정의 역사와 공유된 비전을 물리적으로 구현한 피난처입니다.",
       "keywords": [
-        "주거건축",
-        "지형설계"
+        "자연친화",
+        "주거건축"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Mon, 21 Dec 2026 17:00:00 +0000",
-      "link": "https://www.archdaily.com/1190511/baroneza-house-studio-arthur-casas"
+      "published": "Tue, 22 Dec 2026 17:00:00 +0000",
+      "link": "https://www.archdaily.com/1190515/casa-da-rocha-hpa-arquitetura-e-investimentos"
     },
     {
-      "title_ko": "엘 재규어 파크 / 콜레кти보 C733",
-      "summary": "유카탄 반도의 자연 및 문화유산 보호 지역에서 급격한 도시화에 대응하기 위해 조성된 공원입니다. 생태적 가치를 보존하면서 도시 성장에 따른 압력을 조화롭게 수용합니다.",
+      "title_ko": "디케 루한 하우스 / 피에사 + IR 아르키텍투라",
+      "summary": "부에노스아이레스 삼각주의 양서류적 영토 특성을 지닌 범람원에 위치한 주택입니다. 풍경의 수위 변화를 기록하며 물 위에 떠 있는 듯한 높은 플랫폼 형태로 설계되었습니다.",
       "keywords": [
-        "조경건축",
-        "도시공원"
+        "친환경건축",
+        "플랫폼구조"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Mon, 21 Dec 2026 15:00:00 +0000",
-      "link": "https://www.archdaily.com/1190658/el-jaguar-park-colectivo-c733"
+      "published": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "link": "https://www.archdaily.com/1190666/dique-lujan-house-pieza-plus-ir-arquitectura"
     },
     {
-      "title_ko": "코르테가사 장례 예배당 / L.M.C.O. 아키텍처 & 디자인",
-      "summary": "이 프로젝트는 새로운 중심성을 창출하여 메인 교회에 적절한 도시적 성격을 부여하고 두각을 드러내게 합니다. 이를 통해 주변 일대의 종교 시설 영역 전체를 한층 더 강화합니다.",
+      "title_ko": "웨어하우스 44 / 에스투지오 센트랄 + 아마 아텔리에",
+      "summary": "브라질 캄푸 그란지의 주거 지역에 위치하며 클라이언트의 자동차 컬렉션을 수용하기 위해 지어졌습니다. 빠른 시공 방식을 전제로 개념이 도출된 창고형 공간입니다.",
       "keywords": [
-        "종교건축",
-        "도시재생"
+        "차량수용",
+        "창고건축"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Mon, 21 Dec 2026 13:00:00 +0000",
-      "link": "https://www.archdaily.com/1190308/cortegaca-funeral-chapel-lmco-arquitetura-and-design"
+      "published": "Tue, 22 Dec 2026 13:00:00 +0000",
+      "link": "https://www.archdaily.com/1190629/warehouse-44-estudio-central-plus-amma-atelie"
     },
     {
-      "title_ko": "베르뒤르 극장 / 르메이",
-      "summary": "몬트리올 라 퐁텐 공원의 문화적 중심지인 베르뒤르 극장이 노후화에 따른 폐쇄 이후 새롭게 재개발되었습니다. 야외 공연 공간과 자연 환경 간의 관계를 현대적으로 재해석한 계기가 되었습니다.",
+      "title_ko": "뉴키드, 긴 테이블이 있는 사무실 / 사라 레이드",
+      "summary": "토론토의 크리에이티브 스튜디오를 위해 가구와 건축의 경계를 허물며 재료의 공간적 물성을 탐구한 업무 공간입니다. 가구 제작자와 건축가가 협업하여 독창적인 실내 환경을 조성했습니다.",
       "keywords": [
-        "문화시설",
-        "야외공연장"
+        "오피스인테리어",
+        "재료물성"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Mon, 21 Dec 2026 12:00:00 +0000",
-      "link": "https://www.archdaily.com/1190499/theatre-de-verdure-lemay"
+      "published": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "link": "https://www.archdaily.com/1190715/newkid-office-with-a-long-table-sarah-reid"
     },
     {
-      "title_ko": "아그로시스 / 에스피리투 산투 아르키테투스 아소시아두스",
-      "summary": "소프트웨어 회사를 위해 설계된 이 건물은 오래된 컴퓨터 모니터의 형태에서 영감을 받아 디자인되었습니다. 브라질 크리시우마의 도로 교차점에 위치하며 연면적 약 1,711㎡ 규모로 완공되었습니다.",
+      "title_ko": "CCI 오피스 / 타예르 MRD + 오이오이오이",
+      "summary": "골판지 생산 공장 내부에 위치하며 협업과 디자인, 소통을 위한 회의 공간으로 기획된 파빌리온입니다. 산업 시설 속에서 창의적인 교류를 촉진하는 역할을 합니다.",
       "keywords": [
-        "업무시설",
-        "상업건축"
+        "업무공간",
+        "파빌리온"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Mon, 21 Dec 2026 11:00:00 +0000",
-      "link": "https://www.archdaily.com/871249/agrosys-espirito-santo-arquitetos-associados"
+      "published": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "link": "https://www.archdaily.com/998830/cci-offices-taller-mrd-plus-oioioi"
     },
     {
-      "title_ko": "포퓰러스 / 스튜디오 갱",
-      "summary": "건축가 진 갱이 이끄는 스튜디오 갱이 덴버 다운타운에 완공한 265실 규모의 호텔 프로젝트입니다. 콜로라도주에서 스튜디오 갱의 첫 완공작으로 지역 사회의 새로운 중심지 역할을 목표로 합니다.",
+      "title_ko": "병원을 넘어선 건강: 2026년 돌봄과 웰빙을 위한 건축",
+      "summary": "건강을 단순한 질병의 부재가 아닌 신체적·정신적·사회적 웰빙 상태로 정의하고 이에 부합하는 건축적 접근을 조명합니다. 의료 시설을 넘어 일상 속 치유와 돌봄을 제공하는 공간 디자인 트렌드를 다룹니다.",
       "keywords": [
-        "호텔건축",
-        "도심재생"
+        "웰빙건축",
+        "헬스케어"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Mon, 21 Dec 2026 10:00:00 +0000",
-      "link": "https://www.archdaily.com/1031563/populus-hotel-and-social-hub-studio-gang"
+      "published": "Tue, 22 Dec 2026 07:30:00 +0000",
+      "link": "https://www.archdaily.com/1190196/health-beyond-the-hospital-architecture-for-care-and-well-being-in-2026"
     },
     {
-      "title_ko": "재사용, 시스템, 그리고 일상의 요구: 현대 건축상이 주목하는 가치",
-      "summary": "전통적인 건축상은 공간 조직이나 형태적 아름다움에 주목해 왔습니다. 그러나 최근 수상작들은 자원의 재사용과 시스템, 그리고 일상의 필요를 충족하는 실용적 가치를 높이 평가하고 있습니다.",
+      "title_ko": "님 드 콩레 센터 / 3XN + GXN + 샤반",
+      "summary": "약 3년간의 공사 끝에 프랑스 님에 문을 연 대규모 컨벤션 센터입니다. 덴마크 건축사사무소 3XN과 샤반 아키텍트가 협업하여 지역에 새로운 활력을 불어넣는 공공 건축물로 완성되었습니다.",
       "keywords": [
-        "건축트렌드",
-        "지속가능성"
+        "공공건축",
+        "컨벤션센터"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Mon, 21 Dec 2026 07:30:00 +0000",
-      "link": "https://www.archdaily.com/1189003/reuse-systems-and-everyday-needs-what-architecture-awards-reward-today"
+      "published": "Tue, 22 Dec 2026 07:00:00 +0000",
+      "link": "https://www.archdaily.com/1190407/centre-des-congres-de-nimes-3xn-plus-gxn-plus-chabanne"
     },
     {
-      "title_ko": "아와이노야 주택 / 노부야스 핫토리 + 쇼타 코가",
-      "summary": "일본 기후현 미타케의 숲 경계부에 위치한 목조 주택입니다. 내부를 전통적인 방으로 나누는 대신, 자연과 연속성을 가지는 유연한 공간으로 구성했습니다.",
+      "title_ko": "2026 벽돌 건축 어워드에서 조명된 점토 벽돌의 공예와 혁신",
+      "summary": "루이스 칸의 철학을 바탕으로 재료가 지닌 건축적 잠재력과 점토 벽돌의 현대적 가능성을 재조명합니다. 표현력 넘치는 파사드부터 역사적 보존 건축물에 이르기까지 벽돌의 다양한 활용을 살펴봅니다.",
       "keywords": [
-        "목조주택",
-        "친환경건축"
+        "벽돌건축",
+        "재료공예"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Mon, 21 Dec 2026 07:00:00 +0000",
-      "link": "https://www.archdaily.com/1190372/awai-no-ya-house-nobuyasu-hattori-plus-shota-koga"
+      "published": "Tue, 22 Dec 2026 06:45:00 +0000",
+      "link": "https://www.archdaily.com/1190375/celebrating-craft-and-innovation-in-clay-brick-at-the-2026-brick-in-architecture-awards"
     },
     {
-      "title_ko": "태평양 북서부 지역의 '자연 잠재력을 활용하는' 주택 10선",
-      "summary": "신간 도서 '뉴 노스웨스트'는 해당 지역의 공예 중심 모더니즘 건축 계보를 조명합니다. 자연환경과 적극적으로 교감하는 주거 건축의 모범 사례들을 소개합니다.",
+      "title_ko": "캅시말리스 아키텍츠, 오래된 토마토 가공 공장을 와이너리로 리노베이션",
+      "summary": "그리스 산토리니 섬에 위치한 버려진 20세기 토마토 공장을 시음장, 숙성 셀러, 문화 허브를 갖춘 산토 1911로 탈바꿈시켰습니다. 산업 유산을 현대적인 와이너리 공간으로 재생시킨 프로젝트입니다.",
       "keywords": [
-        "주거건축",
-        "모더니즘"
+        "리노베이션",
+        "와이너리"
       ],
       "source": "Dezeen",
       "region": "해외",
-      "published": "Mon, 21 Dec 2026 18:00:00 +0000",
+      "published": "Tue, 22 Dec 2026 11:30:00 +0000",
+      "link": "https://www.dezeen.com/2026/12/22/kapsimalis-architects-santo-1911/"
+    },
+    {
+      "title_ko": "2026년 최고의 주택 증축 사례들",
+      "summary": "2006년 한 해 동안 진행된 프로젝트 중 가장 흥미롭고 창의적인 주택 증축 사례 10선을 선정하여 소개합니다. 기존 공간의 한계를 극복하고 새로운 주거 형태를 제시한 디자인들을 다룹니다.",
+      "keywords": [
+        "주택증축",
+        "주거디자인"
+      ],
+      "source": "Dezeen",
+      "region": "해외",
+      "published": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "link": "https://www.dezeen.com/2026/12/22/top-home-extensions-2026/"
+    },
+    {
+      "title_ko": "\"유행을 맹목적으로 따르기보다 본능을 믿어야 한다\"는 아누파마 쿤두 인터뷰",
+      "summary": "35년간 친환경 건축을 실천해 온 아누파마 쿤두가 마세오 ICO 전시 개막을 맞아 인터뷰를 진행했습니다. 그녀는 지속가능성은 유행어를 좇는 것이 아니라 자신만의 직관을 믿는 데서 온다고 강조합니다.",
+      "keywords": [
+        "지속가능건축",
+        "친환경디자인"
+      ],
+      "source": "Dezeen",
+      "region": "해외",
+      "published": "Tue, 22 Dec 2026 09:00:00 +0000",
+      "link": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition/"
+    },
+    {
+      "title_ko": "태평양 북서부 지역에서 '자연의 잠재력을 활용하는' 10채의 주택",
+      "summary": "에버그린 주의 공예 중심 모더니즘 계보를 잇는 주거 건축물들을 조명합니다. 자연환경과 적극적으로 상호작용하며 지역의 특색을 살린 주택 디자인을 보여줍니다.",
+      "keywords": [
+        "주거건축",
+        "자연친화"
+      ],
+      "source": "Dezeen",
+      "region": "해외",
+      "published": "Tue, 21 Dec 2026 18:00:00 +0000",
       "link": "https://www.dezeen.com/2026/12/21/new-northwest-architecture-book-lauren-gallow/"
     },
     {
-      "title_ko": "멜버른의 철판 마감 주택, 의도적으로 거리와 소통을 차단하다",
-      "summary": "뉴욕의 소렌슨 오피스와 현지 스튜디오 위드워스(WithWarmth)가 협업하여 멜버른에 설계한 가족 주택입니다. 골판지 금속 파사드로 외부와는 차분하게 거리를 두는 미니멀한 주거 공간입니다.",
+      "title_ko": "멜버른의 철판 마감 주택, 의도적으로 \"거리와 단절된 공간\"을 연출하다",
+      "summary": "골판지 금속 파사드로 마감되어 외부로부터 사생활을 철저히 보호하는 가족 주택입니다. 뉴욕의 소렌슨 오피스와 현지 스튜디오 위드워스 코리아가 협업하여 설계했습니다.",
       "keywords": [
-        "단독주택",
-        "금속외장재"
+        "금속파사드",
+        "단독주택"
       ],
       "source": "Dezeen",
       "region": "해외",
@@ -135,11 +171,11 @@
       "link": "https://www.dezeen.com/2026/12/21/eureka-sorenson-office-withwarmth-studio/"
     },
     {
-      "title_ko": "팝퓰러스, 사우디 월드컵 첫 신축 경기장 공개",
-      "summary": "팝퓰러스가 사우디아라비아 알코바에 47,000석 규모의 아람코 스타디움을 완공했습니다. 이 경기장은 다가오는 2034 FIFA 월드컵과 2027 AFC 아시안컵을 대비해 건립되었습니다.",
+      "title_ko": "팝퓰러스, 사우디아라비아 최초의 월드컵 경기장 공개",
+      "summary": "사우디아라비아 알코바르에 4만 7천 석 규모의 아람코 스타디움이 완공되었습니다. 2034 FIFA 월드컵과 2027 AFC 아시안컵을 대비해 건립된 최신 스포츠 경기장입니다.",
       "keywords": [
-        "경기장",
-        "스포츠건축"
+        "경기장건축",
+        "스포츠시설"
       ],
       "source": "Dezeen",
       "region": "해외",
@@ -147,11 +183,11 @@
       "link": "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup/"
     },
     {
-      "title_ko": "2026년 최고의 건축 및 디자인 전시 10선",
-      "summary": "디젠 이벤트 가이드가 상상력과 창의성을 자극하는 2026년 주요 전시들을 엄선했습니다. 건축, 예술, 디자인의 경계를 넘나드는 다채로운 작품과 행사를 선보입니다.",
+      "title_ko": "2026년 최고의 건축 및 디자인 전람회 10선",
+      "summary": "2006년 한 해 동안 열린 주목할 만한 건축 및 디자인 전시들을 선정해 소개합니다. 창의적이고 상상력을 자극하는 다양한 이벤트와 설치 미술, 건축 전시가 포함되어 있습니다.",
       "keywords": [
-        "전시디자인",
-        "건축문화"
+        "건축전시",
+        "디자인트렌드"
       ],
       "source": "Dezeen",
       "region": "해외",
@@ -159,56 +195,20 @@
       "link": "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/"
     },
     {
-      "title_ko": "IG아키텍츠, 도쿄의 협소주택에 금속 상자들을 적층하다",
-      "summary": "일본의 건축 스튜디오 IG아키텍츠가 도쿄의 좁은 대지 위에 상자 형태의 볼륨을 겹쳐 올린 주택을 완성했습니다. 그랜드 피아노 수용 공간, 주차장, 옥상 테라스 등을 효율적으로 배치했습니다.",
+      "title_ko": "IG아키텍츠, 도쿄의 협소주택에 금속 상자들을 적층하여 컴팩트한 주택 완성",
+      "summary": "도쿄의 좁은 부지에 그랜드 피아노 두 대, 주차 공간, 옥상 테라스를 모두 수용하기 위해 금속 상자 형태의 볼륨을 겹쳐 올린 주택입니다. 공간 활용도를 극대화한 일본의 주거 건축 사례입니다.",
       "keywords": [
         "협소주택",
-        "주거설계"
+        "금속상자"
       ],
       "source": "Dezeen",
       "region": "해외",
-      "published": "Mon, 20 Dec 2026 11:00:00 +0000",
+      "published": "Sun, 20 Dec 2026 11:00:00 +0000",
       "link": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects/"
     },
     {
-      "title_ko": "2026년 최고의 주택 10선",
-      "summary": "디젠이 올해 발행한 주택 기사 중 가장 주목할 만한 주거 프로젝트들을 결산했습니다. 전 세계 혁신적인 주택 디자인의 최신 흐름을 한눈에 보여줍니다.",
-      "keywords": [
-        "올해의주택",
-        "주거디자인"
-      ],
-      "source": "Dezeen",
-      "region": "해외",
-      "published": "Mon, 20 Dec 2026 10:00:00 +0000",
-      "link": "https://www.dezeen.com/2026/12/20/top-houses-2026/"
-    },
-    {
-      "title_ko": "3XN이 설계한님므의 석회암 마감 컨벤션 센터, 도심 도로를 가로지르다",
-      "summary": "덴마크 건축 스튜디오 3XN이 프랑스 님므의 역사적 중심지에 석회암 외장의 컨벤션 센터를 설계했습니다. 기존 도시 도로가 건물을 가로지르는 독특한 형태적 특징을 지닙니다.",
-      "keywords": [
-        "공공건축",
-        "도시디자인"
-      ],
-      "source": "Dezeen",
-      "region": "해외",
-      "published": "Mon, 19 Dec 2026 11:00:00 +0000",
-      "link": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/"
-    },
-    {
-      "title_ko": "JPG.아르크, 브라질 상파울루 호숫가에 골판지 금속 호수 주택을 선보이다",
-      "summary": "JPG.아르크가 브라질 이비우나의 이투파라랑가 저수지변에 목재와 골판지 금속을 활용한 호숫가 주택을 완공했습니다. 자연환경과 어우러지는 아담하고 실용적인 주거 공간입니다.",
-      "keywords": [
-        "호수주택",
-        "목재건축"
-      ],
-      "source": "Dezeen",
-      "region": "해외",
-      "published": "Fri, 18 Dec 2026 18:10:42 +0000",
-      "link": "https://www.dezeen.com/2026/12/18/jpg-arq-clads-compact-lake-house-with-corrugated-metal-in-sao-paulo/"
-    },
-    {
       "title_ko": "2027년 건축 트렌드를 읽는 키워드 5 - 디자인플러스",
-      "summary": "디자인플러스가 다가오는 2027년 건축계의 변화를 이끌어갈 핵심 키워드 5가지를 전망했습니다. 미래 건축 산업의 방향성과 주요 디자인 이슈를 짚어봅니다.",
+      "summary": "다가오는 2027년 건축계의 흐름을 미리 짚어보고 주요 디자인 트렌드와 키워드 5가지를 소개합니다. 미래 건축 시장의 방향성을 가늠할 수 있는 인사이트를 제공합니다.",
       "keywords": [
         "건축트렌드",
         "미래건축"
@@ -219,11 +219,23 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11SmdqdjVadWFxTU5BWHB5MGUtSHkzWTN1Q0s4c1BPcHJ1em8wTHB3YVhKUUI2WkxEZVVaMDh1TlNwSjlMZGlUV2I5NmY?oc=5"
     },
     {
+      "title_ko": "[위클리 디자인] 미리보는 2027 디자인 트렌드 - 디자인플러스",
+      "summary": "2027년에 주목해야 할 디자인 및 건축 분야의 주요 트렌드를 주간 소식 형태로 정리했습니다. 급변하는 디자인 환경 속에서 핵심적인 변화 요소를 짚어봅니다.",
+      "keywords": [
+        "디자인트렌드",
+        "위클리디자인"
+      ],
+      "source": "구글뉴스(국내건축)",
+      "region": "국내",
+      "published": "Sun, 20 Dec 2026 22:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmN21rdWg2NXRxODg2MEpFckMtSjc0YlRTNlF4N2t6WDdlMzRyTnhCZlNGN3c3ZEo5bUlmUUdSU0FoSmh0bGtrVzJpLTE?oc=5"
+    },
+    {
       "title_ko": "[비즈&트렌드] 건설현장까지 접수한 AI‥설계도까지 분석 - MBC 뉴스",
-      "summary": "건설 현장과 설계 분야에 인공지능(AI) 도입이 가속화되고 있습니다. AI가 복잡한 설계도를 직접 분석하며 건설 산업 전반의 효율성을 높이고 있습니다.",
+      "summary": "인공지능(AI) 기술이 건설 현장과 설계 도면 분석 영역까지 깊숙이 도입되고 있는 현황을 조명합니다. AI를 통한 효율성 증대와 건설 산업의 디지털 전환을 보여줍니다.",
       "keywords": [
         "건설AI",
-        "스마트건설"
+        "설계자동화"
       ],
       "source": "구글뉴스(국내건축)",
       "region": "국내",
@@ -232,10 +244,10 @@
     },
     {
       "title_ko": "지속가능한 건축의 트렌드: AI로 구현한 건축 디자인 - 브런치",
-      "summary": "인공지능 기술이 지속가능한 건축 디자인 구현에 적극적으로 활용되고 있습니다. AI 기반 설계를 통해 에너지 효율을 극대화하고 친환경적 건축 프로세스를 구축할 수 있습니다.",
+      "summary": "인공지능 기술이 어떻게 지속가능한 건축 디자인을 실현하고 있는지 그 접점을 살펴봅니다. 친환경 설계와 AI 기술의 융합이 가져오는 건축적 혁신을 다룹니다.",
       "keywords": [
-        "지속가능성",
-        "AI건축디자인"
+        "지속가능건축",
+        "AI디자인"
       ],
       "source": "구글뉴스(국내건축)",
       "region": "국내",
@@ -243,11 +255,23 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WS0RHMG9fYW5lS2V3NThxSXF1TjFMakNfc3ZiMUdndmxVb0o4V29hdHhub1NpcGlzTzdCTVFCbFJodVFOVHAxbm8wQlNGZw?oc=5"
     },
     {
-      "title_ko": "롯데건설, 데이비드 치퍼필드 아키텍츠와 디자인 워크숍 - 한국주택경제신문",
-      "summary": "롯데건설이 세계적인 건축가 그룹 데이비드 치퍼필드 아키텍츠와 손잡고 디자인 워크숍을 개최했습니다. 주거 및 하이엔드 건축 디자인의 차별화를 위한 협력을 강화하고 있습니다.",
+      "title_ko": "[신간 안내]대한경제, ‘2026 건설 메가트렌드’ 발간 - 대한경제",
+      "summary": "대한경제가 2026년 건설 산업의 거시적 흐름과 미래 전망을 담은 신간 '2026 건설 메가트렌드'를 발간했습니다. 건설 시장의 변화를 예측하는 유용한 지침을 제공합니다.",
       "keywords": [
-        "건축디자인",
-        "건설사협업"
+        "건설트렌드",
+        "신간소개"
+      ],
+      "source": "구글뉴스(국내건축)",
+      "region": "국내",
+      "published": "Fri, 21 Nov 2025 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zYnhKb1o3SXF4MXdObnZOMUNBY1Q0T0trZTRSTWMyYTEwOTQwbnFxaXpuLWlNMk1mZFZtRmpua2RrX3FSZlRSMEgtSWU5bFJTakNlLWk4dXJDNGNoclhWWE1RLUVtM1Z2RzZXXzB1RXpBQmZy?oc=5"
+    },
+    {
+      "title_ko": "롯데건설, 데이비드 치퍼필드 아키텍츠와 디자인 워크숍 - 한국주택경제신문",
+      "summary": "롯데건설이 세계적인 건축가 그룹 데이비드 치퍼필드 아키텍츠와 함께 디자인 워크숍을 개최했습니다. 하이엔드 주거 및 건축 디자인 역량을 강화하기 위한 협업의 일환입니다.",
+      "keywords": [
+        "디자인워크숍",
+        "건축협업"
       ],
       "source": "구글뉴스(국내건축)",
       "region": "국내",
@@ -255,8 +279,20 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkQlBJblU5ZlJ4TVpHejA0RWpxdDgyX3poNWRHLWxXWFcyNUtCLXl5aWQzMm10ejVIOHZNYUZtTVR6N0o2YWlSVnhSUjJnTVVsR2dXZDktTHgwYlRhUEhGY29qbHpDUGdu?oc=5"
     },
     {
+      "title_ko": "‘AI가 설계하는 시대, 건축은 인간을 어떻게 지킬 것인가’ - 전기신문",
+      "summary": "인공지능이 건축 설계를 주도하는 시대에 인간 중심의 건축이 나아가야 할 방향을 고찰합니다. 기술 발전 속에서 건축이 지켜야 할 가치와 안전성을 논의합니다.",
+      "keywords": [
+        "AI설계",
+        "인간중심건축"
+      ],
+      "source": "구글뉴스(국내건축)",
+      "region": "국내",
+      "published": "Fri, 21 Nov 2025 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RWE5SQ2daRldNc0h2TVBCaWN3ZTZFSjdvemxFdW5lZGtxdG5TWnZJSHJBa2dIczBMZnpWSDZTN3drS2NoVVdyenR2S0Q1OG1oTmVjZ05FOFZyRDBaVjZuTHREZUZZSTZQRUVTN9IBcEFVX3lxTFA0U3BlSzdTSEwxeG4ydzE0MGRoZ3FyY0U3aUVONlB5QkRXQ1VMZ1lLeU1SQkZuOEpGTUlUclpaeVc5Q2pGd0lTNHVPeW"
+    },
+    {
       "title_ko": "올해 공간 디자인 트렌드 한눈에 보기 - 엘르 코리아 │ ELLE KOREA",
-      "summary": "올해 주목받는 공간 디자인의 주요 흐름과 트렌드를 인테리어 및 건축 관점에서 정리했습니다. 감각적이고 트렌디한 공간 연출의 방향성을 제시합니다.",
+      "summary": "올 한 해 동안 인테리어와 공간 디자인 분야를 관통한 트렌드를 한데 모아 소개합니다. 감각적이면서도 실용적인 최신 공간 연출법을 제시합니다.",
       "keywords": [
         "공간디자인",
         "인테리어트렌드"
@@ -265,42 +301,6 @@
       "region": "국내",
       "published": "Tue, 20 Jan 2026 08:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wakpOeXRjOC15LVVPeUtYcHJQQlRzSk9SdVZEbElFVlJvSTZOZUN2TnFEZUxsc29ISXctYzFzeElIQlNRX3dEd1Iza1BoVWc?oc=5"
-    },
-    {
-      "title_ko": "[신간 안내]대한경제, ‘2026 건설 메가트렌드’ 발간 - 대한경제",
-      "summary": "대한경제신문이 급변하는 건설 시장의 미래를 조망하는 '2026 건설 메가트렌드'를 발간했습니다. 향후 건설 산업이 나아갈 전략적 방향과 주요 이슈를 다룹니다.",
-      "keywords": [
-        "건설메가트렌드",
-        "시장전망"
-      ],
-      "source": "구글뉴스(국내건축)",
-      "region": "국내",
-      "published": "Fri, 21 Nov 2025 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zYnhKb1o3SXF4MXdObnZOMUNBY1Q0T0trZTRSTWMyYTEwOTQwbnFxaXpuLWlNMk1mZFZtRmpua2RrX3FSZlRSMEgtSWU5bFJTakNlLWk4dXJDNGNoclhWWE1RLUVtM1Z2RzZXXzB1RXpBQmZy?oc=5"
-    },
-    {
-      "title_ko": "2025년, 세계가 주목한 공간들 - 디자인플러스",
-      "summary": "디자인플러스가 한 해 동안 전 세계적으로 큰 주목을 받았던 혁신적인 공간과 건축물들을 조명했습니다. 뛰어난 디자인 철학이 담긴 글로벌 건축 사례들을 살펴봅니다.",
-      "keywords": [
-        "글로벌건축",
-        "공간디자인"
-      ],
-      "source": "구글뉴스(국내건축)",
-      "region": "국내",
-      "published": "Mon, 22 Dec 2025 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zaDZKb2t1RzZJQ0hWS1UwcUd4RHVPLWVsUF90eS1jNTl6cWM1Vld2dWtfd2lmYWo2aWk1WF8tWFlZb295SWptdlZ1WEc?oc=5"
-    },
-    {
-      "title_ko": "‘AI가 설계하는 시대, 건축은 인간을 어떻게 지킬 것인가’ - 전기신문",
-      "summary": "AI가 건축 설계를 주도하는 시대에 인간 중심적 건축의 가치와 안전성이 화두로 떠오르고 있습니다. 기술 발전 속에서 인간을 보호하기 위한 건축적 대책과 윤리적 고민을 다룹니다.",
-      "keywords": [
-        "AI건축",
-        "인간중심건축"
-      ],
-      "source": "구글뉴스(국내건축)",
-      "region": "국내",
-      "published": "Fri, 21 Nov 2025 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RWE5SQ2daRldNc0h2TVBCaWN3ZTZFSjdvemxFdW5lZGtxdG5TWnZJSHJBa2dIczBMZnpWSDZTN3drS2NoVVdyenR2S0Q1OG1oTmVjZ05FOFZyRDBaVjZuTHREZUZZSTZQRUVTN9IBcEFVX3lxTFA0U3BlSzdTSEwxeG4ydzE0MGRoZ3FyY0U3aUVONlB5QkRXQ1VMZ1lLeU1SQkZuOEpGTUlUclpaeVc5Q2pGd0lTNHVPeW"
     }
   ]
 }
