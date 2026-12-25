@@ -1,130 +1,130 @@
 {
-  "updated_at": "2026-12-25 08:31 KST",
+  "updated_at": "2026-12-26 08:28 KST",
   "future_report": {
-    "headline": "기후 위기 대응을 위한 친환경 재료와 AI 기반 스마트 건설의 융합",
-    "outlook_short": "단기적으로는 AI 설계 자동화와 스마트 건설 기술이 현장 전반에 빠르게 도입되어 효율성을 극대화할 것이다. 또한 석회, 판축토, 목재(CLT) 등 친환경 전통 재료를 활용한 주거 설계가 더욱 주목받을 것이다.",
-    "outlook_mid": "중기적으로는 극한 기후에 대응하는 해안 및 수상 건축과 함께, 버려진 산업 유산을 복합 문화 공간이나 와이너리로 탈바꿈시키는 공간 재생 프로젝트가 보편화될 것이다. 순환 건축 개념이 스포츠 시설 및 공공 인프라 전반으로 확산되면서 자원 자립형 도시가 구축될 전망이다.",
-    "outlook_long": "장기적으로는 건물 외관 전체가 태양광 패널로 덮이거나 스스로 에너지를 생산하는 자급자족형 오피스가 표준이 될 것이다. AI와 결합된 기후 입법 정책이 도시 구조를 완전히 재편하여 인간과 자연이 공존하는 완전한 지속 가능 도시가 완성될 것이다.",
+    "headline": "자연 소재와 AI 기술의 융합으로 진화하는 지속가능·재생 건축",
+    "outlook_short": "단기적으로는 인공지능(AI)을 활용한 설계 자동화와 도면 분석 기술이 건설 현장과 설계 사무소에 빠르게 안착할 것이다. 또한 목재, 판축토, 천연석 등 친환경 소재를 활용한 주거 설계와 리노베이션 프로젝트가 대중화될 것이다.",
+    "outlook_mid": "중기적으로는 버려진 산업 유산이나 오래된 건물을 현대적 문화 및 주거 공간으로 탈바꿈시키는 재생 건축이 주를 이룰 것이다. 기후 변화에 대응하여 에너지 자립형 건물과 태양광 패널 통합 외장재 디자인이 표준으로 자리잡을 것이다.",
+    "outlook_long": "장기적으로는 건축물의 전 생애주기에서 탄소 배출을 제로화하는 완전한 에너지 자급자족 생태계가 구축될 것이다. 전통 장인정신과 첨단 스마트 건설 기술이 유기적으로 결합된 지능형 친환경 도시가 보편화될 것이다.",
     "weak_signals": [
-      "대지에서 직접 파낸 흙을 활용한 판축토 주택의 친환경 건축상 수상",
-      "기원전부터 사용된 석회 자재의 현대 건축적 부활",
-      "건축 외관 전체를 태양광 패널로 마감한 자급자족형 오피스 등장"
+      "현장에서 채취한 흙(판축토)과 교차적층목재(CLT) 등 원초적 친환경 소재의 급부상",
+      "산업 폐기물 및 노후 공장의 복합 문화 와이너리/허브로의 극적인 전환",
+      "설계도면 분석 및 시공 효율 극대화를 위한 AI의 실무 전면 도입"
     ],
-    "global_vs_korea": "해외 건축계는 판축토, 석회, 목재 등 자연 친화적 재료와 기후 적응형 주거 실험에 집중하고 있는 반면, 국내는 AI를 활용한 설계 자동화와 건설 현장 효율성 제고 등 디지털 전환에 초점을 맞추고 있다. 두 흐름은 향후 친환경과 첨단 기술의 결합 형태로 수렴될 것이다.",
-    "action_tip": "건축 설계자와 학생들은 전통적 친환경 재료의 물성을 깊이 이해하는 동시에, AI와 순환 건축 시뮬레이션 기술을 적극 활용하는 역량을 길러야 한다."
+    "global_vs_korea": "해외 건축계는 목구조, 판축토, 태양광 외장재 등 물리적 친환경 소재와 역사적 유산의 공간 재생에 집중하고 있다. 반면 국내 건축계는 AI 기반의 설계 자동화 및 스마트 건설 현장 도입 등 기술 효율성 향상에 초점을 맞추고 있다.",
+    "action_tip": "설계자는 전통적인 공간 구성과 친환경 자연 소재의 물성을 깊이 이해하는 동시에, AI 설계 툴을 활용한 업무 효율화 역량을 동시에 갖추어야 한다."
   },
   "articles": [
     {
-      "title_ko": "IBSP II 주택 / 이그나시오 로하스 히리고옌 아르키텍토스 + 레오나르도 구스만 발렌시아",
-      "summary": "태평양을 마주한 가파른 경사지에 위치한 이 주택은 해풍, 염분, 강한 일조량 등의 혹독한 기후 조건에 대응하도록 설계되었습니다. 주변 환경의 물리적 특성을 건축적 형태로 정밀하게 풀어낸 것이 특징입니다.",
+      "title_ko": "투핀 하우스 / 블로코 아르키테투스",
+      "summary": "브라질리아 근교에 위치한 이 주택은 2,100제곱미터 부지 위에 지어졌으며, 실내외 공간 사이의 유기적인 통합을 극대화하도록 설계되었습니다.",
       "keywords": [
-        "해안건축",
-        "기후대응",
+        "주거건축",
+        "공간통합",
+        "현대주택"
+      ],
+      "source": "ArchDaily",
+      "region": "해외",
+      "published": "Fri, 25 Dec 2026 17:00:00 +0000",
+      "link": "https://www.archdaily.com/1068530/tupin-house-bloco-arquitetos"
+    },
+    {
+      "title_ko": "사바델의 129ELL 연립주택 리노베이션 / 발리베라 노라이 아르키텍츠",
+      "summary": "건축주 가족의 실제 생활 방식을 면밀히 반영하여 자녀들과의 공존과 소박한 일상을 담아내는 주거 리노베이션을 진행했습니다. 방의 개수보다 거주자의 라이프스타일에 초점을 맞춰 공간을 재구성했습니다.",
+      "keywords": [
+        "리노베이션",
+        "연립주택",
+        "주거공간"
+      ],
+      "source": "ArchDaily",
+      "region": "해외",
+      "published": "Fri, 25 Dec 2026 15:00:00 +0000",
+      "link": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes"
+    },
+    {
+      "title_ko": "갈라마레스의 주택 / 아틀리에 RUA",
+      "summary": "리스본에서 30분 거리에 위치하며 신트라 산맥의 뛰어난 조망을 갖춘 420제곱미터 규모의 단독주택 프로젝트입니다. 지상 2층과 지하실로 구성된 형태로 설계가 진행 중입니다.",
+      "keywords": [
+        "단독주택",
+        "자연조망",
         "주거설계"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "link": "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia"
+      "published": "Fri, 25 Dec 2026 13:00:00 +0000",
+      "link": "https://www.archdaily.com/1037610/house-in-galamares-atelier-rua"
     },
     {
-      "title_ko": "어스 하우스 / 가베아 아르키텍토스",
-      "summary": "화재로 소실된 주택의 기억을 되살리는 동시에 기술적이고 시적인 차원을 담아 재건축한 프로젝트입니다. 안전하게 거주할 수 있는 지속성과 보호의 건축적 의미를 보여줍니다.",
+      "title_ko": "포레스트 에지 하우스 / 마크 소프 디자인",
+      "summary": "미국 뉴욕주 웨스트 캣실에 지어진 다섯 번째 태양광 주택으로, 마크 소프가 디자인을 맡았습니다. 1500평방피트 규모의 2층 주택으로 태양광 에너지로만 완전히 가동됩니다.",
       "keywords": [
-        "주택재건",
-        "지속가능성",
-        "공간재생"
+        "태양광주택",
+        "친환경건축",
+        "목조주택"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Thu, 24 Dec 2026 13:00:00 +0000",
-      "link": "https://www.archdaily.com/1190330/earth-house-gavea-arquitetos"
+      "published": "Fri, 25 Dec 2026 12:00:00 +0000",
+      "link": "https://www.archdaily.com/1036677/forest-edge-house-mtd"
     },
     {
-      "title_ko": "카나번 성 킹스 게이트 / 버트리스",
-      "summary": "카나번 성에서 3년간 진행된 보존 및 개선 프로그램이 성공적으로 완료되었습니다. 중세 시대 성문인 킹스 게이트의 특정 구역이 수세기 만에 처음으로 일반 방문객에게 개방됩니다.",
+      "title_ko": "농가 변환 프로젝트 / 웨닝 홀트캄프 아르키텍텐",
+      "summary": "네덜란드의 역사적 가치가 있는 전통 긴 박공농가를 현대적으로 리노베이션한 프로젝트입니다. 마을 쪽을 향한 역사적 파사드는 보존하고 마당 쪽은 개방적인 현대 주거로 탈바꿈시켰습니다.",
       "keywords": [
-        "역사건축",
-        "문화재보존",
-        "재개관"
+        "농가리노베이션",
+        "역사보존",
+        "재생건축"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "link": "https://www.archdaily.com/1005214/kings-gate-caernarfon-castle-buttress"
+      "published": "Fri, 25 Dec 2026 10:00:00 +0000",
+      "link": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten"
     },
     {
-      "title_ko": "건축가들이 계속해서 석회를 찾는 이유",
-      "summary": "기원전 4000년경부터 전 세계 다양한 문화권에서 사용되어 온 석회는 오랜 역사와 전통을 지닌 건축 자재입니다. 현대 건축가들이 다시 석회를 주목하고 활용하는 이유와 그 가치를 조명합니다.",
+      "title_ko": "테구시갈파의 모더니스트 혁명: 메트로플랜과 1970년대 온두라스의 도시 정체성 변화",
+      "summary": "1975년 군사 정권 하의 온두라스 수도 테구시갈파에서 진행된 도시 계획과 모더니즘 건축의 흐름을 조명합니다. 메트로플랜을 통한 도시 구조의 변화가 당시 온두라스의 도시 정체성에 미친 영향을 다룹니다.",
       "keywords": [
-        "건축재료",
-        "전통재료",
-        "친환경건축"
+        "도시계획",
+        "모더니즘",
+        "건축역사"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Thu, 24 Dec 2026 07:30:00 +0000",
-      "link": "https://www.archdaily.com/1017261/why-architects-keep-returning-to-lime"
+      "published": "Fri, 25 Dec 2026 07:30:00 +0000",
+      "link": "https://www.archdaily.com/1026205/tegucigalpas-modernist-revolution-metroplan-and-the-shift-in-the-urban-identity-of-1970s-honduras"
     },
     {
-      "title_ko": "알라베르디 리조트 / 수굴라 스튜디오",
-      "summary": "조지아 동부의 역사적인 알라베르디 수도원 옆에 위치한 독립형 리조트입니다. 국가의 종교적 유산과 암석 절벽 건축 양식을 현대적인 휴식 공간으로 재해석했습니다.",
+      "title_ko": "비디야쉬람 글로벌 스쿨 / 샨무감 어소시에이츠",
+      "summary": "조드푸르의 역사적 도시 직조 속에서 좁은 거리와 안뜰, 테라스 등 전통 건축 요소를 현대 학교 건축에 녹여냈습니다. 사막 기후에 대응하며 공동체적 교류를 촉진하는 공간 구성을 보여줍니다.",
       "keywords": [
-        "리조트설계",
-        "역사적맥락",
-        "현대건축"
+        "학교건축",
+        "전통건축",
+        "공간구성"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Thu, 24 Dec 2026 07:00:00 +0000",
-      "link": "https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio"
+      "published": "Fri, 25 Dec 2026 07:00:00 +0000",
+      "link": "https://www.archdaily.com/1190633/vidhyashram-global-school-shanmugam-associates"
     },
     {
-      "title_ko": "바르셀로나의 새로운 수변 공간과 이스탄불의 신규 박물관: 금주의 리뷰",
-      "summary": "도시 기반 시설의 변모와 새로운 시민 공간 창출을 통해 건축이 공공 영역과 어떻게 관계를 맺는지 다룹니다. 대규모 개발 속에 사회적 프로그램이 통합되는 최근 도시 건축의 흐름을 보여줍니다.",
+      "title_ko": "'레이와 시대의 장인들' 다큐멘터리, 전통 일본 목구조와 장인정신 조명",
+      "summary": "에도시대 초기 주거 건축의 대표적 사례인 린슌카쿠의 이전 및 복원 과정을 통해 전통 일본 목조건축의 가치를 다룹니다. 현대에 이어지는 전통 목구조의 장인정신과 시공 방식을 영상으로 기록했습니다.",
       "keywords": [
-        "도시공간",
-        "공공건축",
-        "도시재생"
+        "목조건축",
+        "전통장인",
+        "건축다큐멘터리"
       ],
       "source": "ArchDaily",
       "region": "해외",
-      "published": "Thu, 24 Dec 2026 06:30:00 +0000",
-      "link": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review"
+      "published": "Fri, 25 Dec 2026 06:30:00 +0000",
+      "link": "https://www.archdaily.com/1032340/artisans-of-the-reiwa-era-documentary-showcases-traditional-japanese-wood-construction-and-craftsmanship"
     },
     {
-      "title_ko": "델프트 학생 조정 협회 라가 | 순환형 클럽하우스 / 드 아르히텍텐 시에",
-      "summary": "네덜란드에서 가장 오래된 조정 클럽 중 하나인 라가가 델프트의 새로운 부지에 친환경 클럽하우스를 건립했습니다. 순환 건축의 개념을 적용하여 스포츠 전통을 이어갈 새로운 거점을 마련했습니다.",
+      "title_ko": "다두 카스텔루 브랑쿠, 상파울루 주택에 '일상의 공유된 중심지' 조성",
+      "summary": "벽돌, 대리석, 목재 등 따뜻한 천연 재료를 사용하여 거주자 간의 유대감을 높이는 상파울루의 주택을 설계했습니다. 가족이 함께 모여 일상을 공유할 수 있는 중심 공간을 만드는 데 집중했습니다.",
       "keywords": [
-        "순환건축",
-        "친환경디자인",
-        "스포츠시설"
-      ],
-      "source": "ArchDaily",
-      "region": "해외",
-      "published": "Thu, 24 Dec 2026 06:00:00 +0000",
-      "link": "https://www.archdaily.com/1190394/delft-student-rowing-association-laga-circular-clubhouse-de-architekten-cie"
-    },
-    {
-      "title_ko": "외교에서 이동성까지: 도시들이 기후 변화에 대응하기 위해 사용하는 여섯 가지 입법적 대응",
-      "summary": "건축 법규부터 이동성 제한, 지방 정부의 새로운 외교적 역할에 이르기까지 기후 정책이 지역 차원에서 다각도로 논의되고 있습니다. 도시들이 기후 변화에 대응하기 위해 시행 중인 제도적 접근 방식을 분석합니다.",
-      "keywords": [
-        "기후변화",
-        "도시정책",
-        "지속가능성"
-      ],
-      "source": "ArchDaily",
-      "region": "해외",
-      "published": "Thu, 24 Dec 2026 05:30:00 +0000",
-      "link": "https://www.archdaily.com/1036162/from-diplomacy-to-mobility-six-legislative-responses-cities-are-using-to-confront-climate-change"
-    },
-    {
-      "title_ko": "다두 카스텔루 브랑쿠, 상파울루 주택에 '일상의 공유 중심지' 조성",
-      "summary": "벽돌, 대리석, 목재 등 따뜻하고 자연 친화적인 소재를 사용하여 거주자 간의 유대감을 높이는 상파울루의 주택을 디자인했습니다. 일상 속에서 소통과 교류를 촉진하는 공간적 배치가 돋보입니다.",
-      "keywords": [
-        "주거건축",
         "천연소재",
-        "공간디자인"
+        "주거인테리어",
+        "공동체공간"
       ],
       "source": "Dezeen",
       "region": "해외",
@@ -133,11 +133,11 @@
     },
     {
       "title_ko": "MVRDV, 대만에 태양광 패널로 덮인 건물로 '정상에 대한 통념을 깨다'",
-      "summary": "네덜란드 스튜디오 MVRDV가 대만 타이중에 완공한 오피스 및 유지보수 건물로, 외관에 2,000장이 넘는 태양광 패널을 설치했습니다. 자체 에너지를 생산하는 자급자족형 디자인으로 건축의 에너지 효율 한계를 확장했습니다.",
+      "summary": "대만 타이중에 완공된 자급자족형 오피스 겸 유지관리 건물인 '선 록'은 외관에 2,000장이 넘는 태양광 패널을 부착했습니다. 건축물의 에너지 자립과 지속가능한 디자인의 한계를 확장한 사례입니다.",
       "keywords": [
-        "태양광건축",
-        "친환경오피스",
-        "에너지자립"
+        "태양광패널",
+        "지속가능건축",
+        "외장디자인"
       ],
       "source": "Dezeen",
       "region": "해외",
@@ -145,12 +145,12 @@
       "link": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/"
     },
     {
-      "title_ko": "2026년 최고의 홀리데이 홈 및 오락용 오두막 10선",
-      "summary": "올 한 해 동안 Dezeen에서 큰 사랑을 받았던 전 세계의 휴가지 주택과 캐빈 10곳을 엄선하여 소개합니다. 자연 속에서 영감을 얻을 수 있는 다양한 휴식용 주거 건축 트렌드를 엿볼 수 있습니다.",
+      "title_ko": "2026년 최고의 홀리데이 홈 및 오두막 10선",
+      "summary": "디진(Dezeen)에서 2026년 한 해 동안 소개된 가장 인기 있는 휴가용 주택과 오두막 디자인 10가지를 정리했습니다. 자연 속에서 휴식을 취할 수 있는 다양한 감각적 휴양지 건축을 선보입니다.",
       "keywords": [
         "휴가용주택",
-        "캐빈디자인",
-        "주거트렌드"
+        "오두막",
+        "건축결산"
       ],
       "source": "Dezeen",
       "region": "해외",
@@ -158,12 +158,12 @@
       "link": "https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review/"
     },
     {
-      "title_ko": "'뛰어나게 제작된' 판축토 주택, RIBA 2026 올해의 주택 선정",
-      "summary": "영국 런던의 턱시 디자인 스튜디오가 대지에서 직접 파낸 흙을 활용해 완공한 농촌 주택이 영국왕립건축가협회(RIBA) 올해의 주택으로 선정되었습니다. 뛰어난 장인정신과 친환경 지역 재료의 미학을 인정받았습니다.",
+      "title_ko": "'뛰어나게 제작된' 판축토 주택, RIBA 2026 올해의 집 수상",
+      "summary": "영국 런던의 터키 디자인 스튜디오가 현장에서 파낸 흙을 이용해 지은 친환경 농촌 주택이 영국왕립건축가협회(RIBA) 올해의 집으로 선정되었습니다. 자연 소재를 활용한 뛰어난 장인정신이 돋보입니다.",
       "keywords": [
         "판축토",
         "친환경주택",
-        "RIBA"
+        "RIBA올해의집"
       ],
       "source": "Dezeen",
       "region": "해외",
@@ -171,12 +171,12 @@
       "link": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/"
     },
     {
-      "title_ko": "다미앙 블루메티, 플로리다의 수상 가옥으로 새러소타 건축 유산을 이어가다",
-      "summary": "다미앙 블루메티 건축사사무소가 송판 무늬 콘크리트와 목재 스크린을 적용한 플로리다 주택을 설계했습니다. 기후 변화에 적응하는 디자인 전략을 도입하면서 지역 주거 건축의 역사적 유산을 현대적으로 계승했습니다.",
+      "title_ko": "다미앙 블루메티, 플로리다 사라소타 건축 유산을 잇는 수상 가옥 선보여",
+      "summary": "플로리다 지역의 전통 주거 건축 유산을 계승하면서 기후 변화에 적응할 수 있도록 설계된 주택입니다. 노출 콘크리트와 목재 스크린을 활용하여 환경에 대응하는 디자인 전략을 적용했습니다.",
       "keywords": [
+        "기후변화대응",
         "수상가옥",
-        "기후적응",
-        "주거건축"
+        "지역건축"
       ],
       "source": "Dezeen",
       "region": "해외",
@@ -184,12 +184,12 @@
       "link": "https://www.dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida/"
     },
     {
-      "title_ko": "세바스티안 페랑, 런던의 자택에서 구조용 목재의 매력을 선보이다",
-      "summary": "건축가이자 목수이수인 세바스티안 페랑이 런던의 틈새 대지에 교차집성목(CLT) 구조를 그대로 노출하여 직접 지은 주택입니다. 따뜻한 색감의 목재 인테리어를 통해 친환경적이고 아늑한 실내 분위기를 연출했습니다.",
+      "title_ko": "세바스티앙 페랑, 런던 자택에 구조용 목재를 적용하다",
+      "summary": "건축가이자 목수인 세바스티앙 페랑이 런던의 틈새 부지에 자신의 집을 직접 지었습니다. 교차적층목재(CLT) 구조를 그대로 노출시켜 따뜻한 색감의 실내 공간을 연출했습니다.",
       "keywords": [
-        "목조건축",
+        "목구조",
         "CLT",
-        "주거설계"
+        "셀프빌드"
       ],
       "source": "Dezeen",
       "region": "해외",
@@ -197,12 +197,12 @@
       "link": "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao/"
     },
     {
-      "title_ko": "2026년 주요 건축 뉴스 10선",
-      "summary": "대형 문화 시설의 개관부터 네옴(Neom) 프로젝트의 변화 등 2026년 한 해 동안 건축계를 뜨겁게 달궜던 주요 이슈들을 되돌아봅니다. 올 한 해 전 세계 건축계의 흐름을 요약하는 총결산 기사입니다.",
+      "title_ko": "2026년 최고의 건축 뉴스 10선",
+      "summary": "2026년 한 해 동안 일어난 주요 문화 건축물의 개관부터 네옴(Neom) 프로젝트의 변화 등 굵직한 건축 이슈들을 되짚어봅니다. 전 세계 건축계의 주요 흐름과 논란들을 한눈에 정리합니다.",
       "keywords": [
-        "건축이슈",
-        "연말결산",
-        "글로벌트렌드"
+        "건축뉴스",
+        "메가프로젝트",
+        "건축결산"
       ],
       "source": "Dezeen",
       "region": "해외",
@@ -210,24 +210,24 @@
       "link": "https://www.dezeen.com/2026/12/23/biggest-architecture-stories-2026/"
     },
     {
-      "title_ko": "캅시말리스 아키텍츠, 버려진 토마토 가공 공장을 와이너리로 개조",
-      "summary": "그리스 산토리니 섬에 위치한 버려진 20세기 토마토 가공 공장을 와인 시음장, 숙성 셀러, 문화 허브 기능을 갖춘 '산토 1911'로 탈바꿈시켰습니다. 산업 유산을 현대적인 복합 문화 공간으로 재생한 사례입니다.",
+      "title_ko": "캅시말리스 아키텍츠, 오래된 토마토 가공 공장을 와이너리로 리노베이션",
+      "summary": "그리스 산토리니섬에 위치한 버려진 20세기 토마토 공장을 와인 시음장과 숙성고, 문화 허브를 갖춘 '산토 1911'로 탈바꿈시켰습니다. 산업 유산을 현대적인 문화 공간으로 재생한 대표적 사례입니다.",
       "keywords": [
-        "공간재생",
+        "산업유산재생",
         "와이너리",
-        "역사적건축물"
+        "건축리노베이션"
       ],
       "source": "Dezeen",
       "region": "해외",
       "published": "Wed, 22 Dec 2026 11:30:00 +0000",
-      "link": "https://www.dezeen.com/2026/12/22/kapsimalis-architects-sant"
+      "link": "https://www.dezeen.com/2026/12/22/kapsimalis-architects-santo-1911/"
     },
     {
       "title_ko": "[위클리 디자인] 미리보는 2027 디자인 트렌드 - 디자인플러스",
-      "summary": "다가오는 2027년의 디자인 및 건축 분야 트렌드를 미리 조망합니다. 미래 지향적인 공간 디자인의 방향성과 주요 변화 요소를 예측합니다.",
+      "summary": "다가오는 2027년 디자인 분야의 주요 흐름과 변화를 미리 전망하는 콘텐츠입니다. 최신 트렌드를 파악할 수 있는 디자인적 인사이트를 제공합니다.",
       "keywords": [
         "디자인트렌드",
-        "미래건축",
+        "미래전망",
         "공간디자인"
       ],
       "source": "구글뉴스(국내건축)",
@@ -236,25 +236,38 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmN21rdWg2NXRxODg2MEpFckMtSjc0YlRTNlF4N2t6WDdlMzRyTnhCZlNGN3c3ZEo5bUlmUUdSU0FoSmh0bGtrVzJpLTE?oc=5"
     },
     {
-      "title_ko": "[비즈&트렌드] 건설현장까지 접수한 AI‥설계도까지 분석 - MBC 뉴스",
-      "summary": "인공지능(AI) 기술이 건축 설계도 분석을 넘어 실제 건설 현장까지 적극적으로 도입되고 있습니다. 건설 산업 전반의 생산성과 효율성을 높이는 디지털 혁신을 보여줍니다.",
+      "title_ko": "2027년 건축 트렌드를 읽는 키워드 5 - 디자인플러스",
+      "summary": "2027년 건축 및 공간 디자인 시장을 주도할 핵심 키워드 5가지를 선정해 분석합니다. 향후 건축계가 주목해야 할 방향성을 제시합니다.",
       "keywords": [
-        "인공지능",
-        "스마트건설",
-        "설계자동화"
+        "건축트렌드",
+        "핵심키워드",
+        "미래건축"
+      ],
+      "source": "구글뉴스(국내건축)",
+      "region": "국내",
+      "published": "Fri, 18 Dec 2026 03:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11SmdqdjVadWFxTU5BWHB5MGUtSHkzWTN1Q0s4c1BPcHJ1em8wTHB3YVhKUUI2WkxEZVVaMDh1TlNwSjlMZGlUV2I5NmY?oc=5"
+    },
+    {
+      "title_ko": "[비즈&트렌드] 건설현장까지 접수한 AI‥설계도까지 분석 - MBC 뉴스",
+      "summary": "인공지능(AI) 기술이 건설 현장을 넘어 설계도면 분석까지 영역을 확장하고 있습니다. 설계 자동화와 시공 효율성을 높이는 AI 기술의 도입 현황을 조명합니다.",
+      "keywords": [
+        "건설AI",
+        "설계자동화",
+        "스마트건설"
       ],
       "source": "구글뉴스(국내건축)",
       "region": "국내",
       "published": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tWVZURmV0cjF5TVdaV28weFdJUENMakk2Szc1ZXowdlVfb1FnM016Z0xtODEyOWl0UjktSmdfOE04YlFOenQyQUFfMmhRbVR5M1R6VWN2QVptXzVKV0hNejJSd2QzUXlUd2R6Vk5udm85MnF1NHBKU2hn0gF6QVVfeXFMUG5iYnk3NXgyZmZZWmpvWXNGZHNXMTdiLUsxUWx4QkVUUFBnZklxMEJEdnlmM0U4ZW8yMFEzRGFjNTl6bk5zMVdxcjhvZnV5N2lTZkhua3c5QWZZQUxSdGVHZGJ5VS1QVkU2TEVxNk1hdmNudjVDUzhkQ0E?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tWVZURmV0cjF5TVdaV28weFdJUENMakk2Szc1ZXowdlVfb1FnM016Z0xtODEyOWl0UjktSmdfOE04YlFOenQyQUFfMmhRbVR5M1R6VWN2QVptXzVKV0hNejJSd2QzUXlUd2R6Vk5udm85MnF1NHBKU2hn0gF6QVVfeXFMUG5iYnk3NXgyZmZZWmpvWXNGZHNXMTdiLUsxUWx4QkVUUFBnZklxMEJEdnlmM0U4ZW8yMFEzRGFqNTl6bk5zMVdxcjhvZnV5N2lTZkhua3c5QWZZQUxSdGVHZGJ5VS1QVkU2TEVxNk1hdmNudjVDUzhkQ0E?oc=5"
     },
     {
       "title_ko": "지속가능한 건축의 트렌드: AI로 구현한 건축 디자인 - 브런치",
-      "summary": "인공지능 기술을 활용하여 지속 가능한 건축 디자인을 구현하는 방법과 최신 트렌드를 다룹니다. 친환경적 요소와 첨단 기술의 결합이 가져올 건축의 미래를 전망합니다.",
+      "summary": "지속가능한 건축 구현을 위해 인공지능(AI) 디자인 기술이 어떻게 활용되는지 살펴봅니다. 친환경적이고 효율적인 건축 설계를 위한 새로운 가능성을 제시합니다.",
       "keywords": [
-        "지속가능한건축",
-        "인공지능",
-        "친환경디자인"
+        "지속가능건축",
+        "AI디자인",
+        "친환경건축"
       ],
       "source": "구글뉴스(국내건축)",
       "region": "국내",
@@ -262,25 +275,12 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WS0RHMG9fYW5lS2V3NThxSXF1TjFMakNfc3ZiMUdndmxVb0o4V29hdHhub1NpcGlzTzdCTVFCbFJodVFOVHAxbm8wQlNGZw?oc=5"
     },
     {
-      "title_ko": "[신간 안내]대한경제, ‘2026 건설 메가트렌드’ 발간 - 대한경제",
-      "summary": "대한경제에서 발간한 신간을 통해 2026년 건설 및 건축 산업을 관통하는 거대한 흐름과 핵심 트렌드를 소개합니다. 업계 종사자들이 주목해야 할 시장 변화와 미래 전략을 제시합니다.",
-      "keywords": [
-        "건설메가트렌드",
-        "시장분석",
-        "건축도서"
-      ],
-      "source": "구글뉴스(국내건축)",
-      "region": "국내",
-      "published": "Fri, 21 Nov 2025 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zYnhKb1o3SXF4MXdObnZOMUNBY1Q0T0trZTRSTWMyYTEwOTQwbnFxaXpuLWlNMk1mZFZtRmpua2RrX3FSZlRSMEgtSWU5bFJTakNlLWk4dXJDNGNoclhWWE1RLUVtM1Z2RzZXXzB1RXpBQmZy?oc=5"
-    },
-    {
       "title_ko": "롯데건설, 데이비드 치퍼필드 아키텍츠와 디자인 워크숍 - 한국주택경제신문",
-      "summary": "롯데건설이 세계적인 건축가 그룹 데이비드 치퍼필드 아키텍츠와 함께 디자인 워크숍을 개최했습니다. 글로벌 선진 설계 노하우를 공유하고 혁신적인 주거 및 건축 디자인을 모색하는 자리였습니다.",
+      "summary": "롯데건설이 세계적인 건축가 그룹 데이비드 치퍼필드 아키텍츠와 함께 디자인 워크숍을 개최했습니다. 주거 및 상업 시설의 혁신적인 디자인 발전을 위한 협업을 진행했습니다.",
       "keywords": [
-        "디자인워크숍",
         "건설협업",
-        "하이엔드건축"
+        "디자인워크숍",
+        "건축설계"
       ],
       "source": "구글뉴스(국내건축)",
       "region": "국내",
@@ -288,43 +288,43 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkQlBJblU5ZlJ4TVpHejA0RWpxdDgyX3poNWRHLWxXWFcyNUtCLXl5aWQzMm10ejVIOHZNYUZtTVR6N0o2YWlSVnhSUjJnTVVsR2dXZDktTHgwYlRhUEhGY29qbHpDUGdu?oc=5"
     },
     {
-      "title_ko": "2025년, 세계가 주목한 공간들 - 디자인플러스",
-      "summary": "2025년 한 해 동안 전 세계적으로 큰 주목을 받았던 혁신적인 공간과 건축물들을 되돌아봅니다. 시대적 가치를 반영한 우수한 공간 디자인 사례들을 소개합니다.",
-      "keywords": [
-        "주목받는공간",
-        "공간디자인",
-        "올해의건축"
-      ],
-      "source": "구글뉴스(국내건축)",
-      "region": "국내",
-      "published": "Mon, 22 Dec 2025 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zaDZKb2t1RzZJQ0hWS1UwcUd4RHVPLWVsUF90eS1jNTl6cWM1Vld2dWtfd2lmYWo2aWk1WF8tWFlZb295SWptdlZ1WEc?oc=5"
-    },
-    {
-      "title_ko": "‘AI가 설계하는 시대, 건축은 인간을 어떻게 지킬 것인가’ - 전기신문",
-      "summary": "인공지능이 주도하는 건축 설계 시대 속에서 인간 중심의 가치와 안전을 어떻게 지켜나갈지 고찰합니다. 기술 발전과 건축의 윤리적 과제를 동시에 다룹니다.",
-      "keywords": [
-        "AI설계",
-        "인간중심건축",
-        "건축윤리"
-      ],
-      "source": "구글뉴스(국내건축)",
-      "region": "국내",
-      "published": "Fri, 21 Nov 2025 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RWE5SQ2daRldNc0h2TVBCaWN3ZTZFSjdvemxFdW5lZGtxdG5TWnZJSHJBa2dIczBMZnpWSDZTN3drS2NoVVdyenR2S0Q1OG1oTmVjZ05FOFZyRDBaVjZuTHREZUZZSTZQRUVTN9IBcEFVX3lxTFA0U3BlSzdTSEwxeG4ydzE0MGRoZ3FyY0U3aUVONlB5QkRXQ1VMZ1lLeU1SQkZuOEpGTUlUclpaeVc5Q2pGd0lTNHVPeWklblpNdVVMUU81WmNoeGJiUDgwRWZQUWIteGFYS3pNdHZ2WEE?oc=5"
-    },
-    {
       "title_ko": "올해 공간 디자인 트렌드 한눈에 보기 - 엘르 코리아 │ ELLE KOREA",
-      "summary": "최근 인기를 끌고 있는 공간 디자인 트렌드를 한눈에 살펴볼 수 있도록 정리했습니다. 라이프스타일과 맞닿아 있는 감각적인 인테리어와 건축 트렌드를 제시합니다.",
+      "summary": "최근 공간 디자인 분야에서 주목받는 인테리어와 건축 트렌드를 소개합니다. 라이프스타일 변화에 따른 감각적인 공간 연출 방식을 다룹니다.",
       "keywords": [
         "공간디자인",
-        "인테리어트렌드",
-        "라이프스타일"
+        "인테리어",
+        "디자인트렌드"
       ],
       "source": "구글뉴스(국내건축)",
       "region": "국내",
       "published": "Tue, 20 Jan 2026 08:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wakpOeXRjOC15LVVPeUtYcHJQQlRzSk9SdVZEbElFVlJvSTZOZUN2TnFEZUxsc29ISXctYzFzeElIQlNRX3dEd1Iza1BoVWc?oc=5"
+    },
+    {
+      "title_ko": "[건축 트렌드2026⑥] 한국의 선택 - 케이트렌디뉴스",
+      "summary": "2026년 건축계의 글로벌 흐름 속에서 한국 건축이 선택한 방향성과 전략을 분석합니다. 국내 시장의 특수성을 반영한 건축적 해법을 모색합니다.",
+      "keywords": [
+        "건축트렌드",
+        "한국건축",
+        "건설전략"
+      ],
+      "source": "구글뉴스(국내건축)",
+      "region": "국내",
+      "published": "Fri, 16 Jan 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wb3lfR1RrbU13T2FsN1F5UERhWnAyaVROVl9YVTBpeFhZbTVfWUZGWS1SMzFUYUhtMllMM21iUmJ0TVJaRUVTQnJ6WnYxbDJXRnNNR0VtMVZsRUVIa1Jlb1hQenN0VVluak9WRkcwb1o?oc=5"
+    },
+    {
+      "title_ko": "[신간 안내]대한경제, ‘2026 건설 메가트렌드’ 발간 - 대한경제",
+      "summary": "대한경제에서 2026년 건설 산업의 거시적 흐름을 담은 도서 '2026 건설 메가트렌드'를 발간했습니다. 향후 건설 및 부동산 시장의 핵심 이슈를 심도 있게 다룹니다.",
+      "keywords": [
+        "건설메가트렌드",
+        "신간안내",
+        "부동산시장"
+      ],
+      "source": "구글뉴스(국내건축)",
+      "region": "국내",
+      "published": "Fri, 21 Nov 2025 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zYnhKb1o3SXF4MXdObnZOMUNBY1Q0T0trZTRSTWMyYTEwOTQwbnFxaXpuLWlNMk1mZFZtRmpua2RrX3FSZlRSMEgtSWU5bFJTakNlLWk4dXJDNGNoclhWWE1RLUVtM1Z2RzZXXzB1RXpBQmZy?oc=5"
     }
   ]
 }
